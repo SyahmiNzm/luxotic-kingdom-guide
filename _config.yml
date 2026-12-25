@@ -1,0 +1,8 @@
+# Settings for GitHub Pages. Keep this file next to README.md.
+title: "Luxotic Kingdom: Oxcart & Crown Guide"
+description: "Free player guide for the Roblox game Luxotic Kingdom: Oxcart & Crown (formerly Kingdom Legions). How to start, recruit soldiers, fight waves and work in the kingdom."
+lang: en
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
