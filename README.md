@@ -1,6 +1,6 @@
 # How to play Luxotic Kingdom: Oxcart & Crown (Roblox guide)
 
-**Luxotic Kingdom: Oxcart & Crown** is a Roblox game set in a fantasy kingdom. You recruit soldiers, build an army to fight waves of enemies, and work in the kingdom by mining, cutting wood, fishing and hauling trade packs. To start, follow the main quest: its first step is to recruit one soldier.
+**Luxotic Kingdom: Oxcart & Crown** is a Roblox game set in a fantasy kingdom. You recruit soldiers, build an army to fight waves of enemies, and work in the kingdom by mining, cutting wood, fishing and crafting trade packs. To start, follow the main quest: its first step is to recruit one soldier.
 
 *Last updated: 25 December 2026. The game is in closed beta, so details can change with each update.*
 
@@ -9,9 +9,9 @@
 | | |
 |---|---|
 | **Full name** | Luxotic Kingdom: Oxcart & Crown |
-| **Earlier name** | Kingdom Legions |
+| **Earlier name** | Kingdom Legions: Army Defense |
 | **Platform** | Roblox, on phone, tablet and computer |
-| **Type of game** | Army building, casual life sim |
+| **Type of game** | Army building and casual life sim |
 | **Status** | Closed beta |
 
 ## How to start
@@ -23,14 +23,14 @@
 
 ## Recruiting soldiers
 
-Each recruit is a random roll, so you don't know which soldier you will get. Some soldiers are rarer than others. Keep recruiting to grow your collection and make your army stronger.
+Each recruit is a random roll, so you don't know which soldier you will get. Keep recruiting to grow your collection and make your army stronger.
 
 ## Battles
 
-Enemies come in waves, and the waves get harder as you go. There are two kinds of place to fight:
+Your army fights enemies that come in waves. There are two kinds of place to fight:
 
-- **The battlefield**, where your army faces the waves.
-- **Bandit camps**, which you can find out in the world.
+- **The battlefield**
+- **Bandit camps**
 
 If a wave is too hard, recruit more soldiers or get better gear, then try again.
 
@@ -41,23 +41,13 @@ Jobs and practical exams are played by hand. You do the task yourself in the wor
 ## Work around the kingdom
 
 - **Mining:** dig for ore at the mines.
-- **Lumbering:** cut wood in the forest.
+- **Lumbering:** cut wood.
 - **Fishing:** catch fish.
-- **Trade packs:** craft packs and carry them to sell.
+- **Trade packs:** craft packs of goods.
 
 ## Gear
 
 Get new gear at the **Armory**.
-
-## Places to know
-
-- **The castle**, in the main kingdom
-- **The battlefield**
-- **The Armory**
-- **The mines**
-- **The forest**
-- **The orc kingdom**
-- **The elf kingdom**
 
 ## Controls
 
@@ -65,6 +55,42 @@ Walk up to something you can use and a prompt appears on it.
 
 - **Computer:** press the key shown on the prompt, **E** or **F**.
 - **Phone or tablet:** tap the prompt.
+- **Boats:** jump to stop driving.
+
+## Planned and in development
+
+**These features are planned or still being built. They may not be in the game yet, and they can change.** This guide has no release dates for them.
+
+### Combat and gear
+
+- **Hands-on combat:** your commander walks forward on their own while you swipe, tap and hold to fight. The commander can be defeated, so you need to pay attention.
+- **Armor classes:** light, medium and heavy armor.
+
+### Gathering and trade
+
+- **The forest:** its own area for cutting wood by hand.
+- **Sea fishing:** catch big fish at sea, carry them onto your boat, then sail back to sell them.
+- **Trade runs:** each place turns its own materials into trade packs, such as food, metal goods and planks. Load them on a cart or wagon and sell them somewhere else. Longer trips pay more, and so do goods that a place wants.
+- **Player Market:** list items from your Bag for other players to buy, then collect your coins after the sale. New gear stays at the Armory.
+
+### Housing
+
+- **Your own house:** the basic house is free. Better houses are built through mining and lumbering.
+- **Design your plot:** place and move your house, farm beds, forge, refinery, sawmill and trade pack maker. You can start from a ready-made design or reset to one. The extra pieces must be crafted.
+- **House or army:** a plot can hold either your house or your army platform.
+- **Farming and cooking:** grow ingredients on your plot or buy them at the market, then cook in your own house from a recipe book.
+
+### The world
+
+- **Orc kingdom:** near the mines.
+- **Elf kingdom:** behind the forest.
+- **Housing area:** on the west side of the kingdom.
+
+### Later ideas
+
+- **Stars:** merge duplicate soldiers to add stars and raise their level cap.
+- **Mounts:** ride on the bigger roads.
+- **Seasonal ranking:** see who can clear the most waves.
 
 ## Common questions
 
@@ -82,7 +108,15 @@ Follow the main quest and recruit one soldier.
 
 ### Can I play on my phone?
 
-Yes. The game works on mobile.
+Yes. The game works on mobile, and most players play it there.
+
+### Does Luxotic Kingdom have housing?
+
+Housing is planned. As of 25 December 2026 it is listed as in development. The basic house will be free.
+
+### Can I trade with other players?
+
+A Player Market is planned, where you can list items for other players to buy. As of 25 December 2026 it is listed as in development.
 
 ### Is the game finished?
 
